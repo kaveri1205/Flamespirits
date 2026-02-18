@@ -1,0 +1,39 @@
+# Virtual environment (never push)
+.venv/
+venv/
+env/
+
+# Environment & secrets (GEMINI_API_KEY, HF_API_KEY, IBM_API_KEY, etc.)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.manifest
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+*.log
+*.tmp
+.cache/

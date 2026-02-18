@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>VibeForge – AI Branding Studio</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <h1>VibeForge</h1>
+        <p>AI-powered branding co-pilot for startups & creators.</p>
+      </header>
+
+      <main>
+        <section class="panel">
+          <h2>1. Brand Identity</h2>
+          <label>Industry</label>
+          <input id="industry" placeholder="eg. fintech, streetwear, wellness" />
+
+          <label>Vibe</label>
+          <input id="vibe" placeholder="eg. bold, calm, playful, premium" />
+
+          <label>Keywords (comma separated)</label>
+          <input id="keywords" placeholder="eg. trust, speed, community" />
+
+          <button id="btn-brand">Generate brand</button>
+
+          <div id="brand-output" class="output"></div>
+        </section>
+
+        <section class="panel">
+          <h2>2. Content Ideas</h2>
+          <label>Brand name</label>
+          <input id="content-brand" placeholder="Your brand name" />
+
+          <label>Platform</label>
+          <select id="platform">
+            <option value="instagram">Instagram</option>
+            <option value="linkedin">LinkedIn</option>
+            <option value="website">Website landing</option>
+            <option value="x">X (Twitter)</option>
+          </select>
+
+          <label>Goal</label>
+          <input id="goal" placeholder="eg. launch hype, conversions, awareness" />
+
+          <label>Tone</label>
+          <input id="tone" placeholder="eg. bold, friendly, minimal" />
+
+          <button id="btn-content">Generate content ideas</button>
+
+          <ul id="content-output" class="output list"></ul>
+        </section>
+
+        <section class="panel">
+          <h2>3. Sentiment Check</h2>
+          <label>Paste your copy</label>
+          <textarea
+            id="sentiment-text"
+            rows="5"
+            placeholder="Paste ad copy, tweet, or headline here"
+          ></textarea>
+          <button id="btn-sentiment">Analyze sentiment</button>
+          <div id="sentiment-output" class="output"></div>
+        </section>
+
+        <section class="panel">
+          <h2>4. Logo Direction</h2>
+          <label>Brand name</label>
+          <input id="logo-brand" placeholder="Your brand name" />
+
+          <label>Vibe</label>
+          <input id="logo-vibe" placeholder="eg. futuristic, earthy, luxury" />
+
+          <label>Colors (comma separated)</label>
+          <input id="logo-colors" placeholder="eg. #FF5A5F, navy, cream" />
+
+          <button id="btn-logo">Generate logo brief</button>
+
+          <div id="logo-output" class="output"></div>
+          <img id="logo-preview" class="logo-preview" alt="Logo preview" />
+        </section>
+      </main>
+
+      <footer>
+        <span>Built for GenAI Forge – FastAPI + Gemini/IBM/HF ready.</span>
+      </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+  </html>
+
